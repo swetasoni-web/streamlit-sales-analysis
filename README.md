@@ -36,7 +36,7 @@ The main objective is to understand sales performance, identify the highest reve
   
 - Analyze category-wise product counts.
 
-   ![image alt]
+   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/abe17bfe0edf1121a96e7fc5bdcd53a743ef2aba/5.png)
   
 - Filter products priced above ₹2,000.
 
