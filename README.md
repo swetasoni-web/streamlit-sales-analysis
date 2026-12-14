@@ -27,14 +27,22 @@ The main objective is to understand sales performance, identify the highest reve
   
 - Identify the highest revenue-generating brand.
 
-  ![image alt](
+  ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/c857f6a140087fbf822057af99362547df21946d/4.png)
   
 - Calculate average product price and customer rating.
 
   ![image alt]
 - Analyze category-wise product counts.
+
+   ![image alt]
+  
 - Filter products priced above ₹2,000.
+
+   ![image alt]
+  
 - Visualize brand-wise revenue using a bar chart.
+
+   ![image alt]
 
 ##   Technologies Used
 
