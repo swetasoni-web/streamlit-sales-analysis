@@ -16,6 +16,10 @@ The main objective is to understand sales performance, identify the highest reve
 ##  Project Objectives
 
 - Display the complete clothing brand sales dataset.
+
+- ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/50a8d36b93989bf4d017ddb37e475f65d6a41792/2.png)
+
+
 - Calculate total sales revenue.
 - Identify the highest revenue-generating brand.
 - Calculate average product price and customer rating.
