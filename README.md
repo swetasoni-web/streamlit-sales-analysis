@@ -24,27 +24,39 @@ The main objective is to understand sales performance, identify the highest reve
 
   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/47d39d407be41df41ec7060429317cce0ca85ea9/3.png)
 
+
   
 - Identify the highest revenue-generating brand.
 
+
   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/c857f6a140087fbf822057af99362547df21946d/4.png)
+
   
 - Calculate average product price and customer rating.
 
+
   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/abe17bfe0edf1121a96e7fc5bdcd53a743ef2aba/5.png)
+
 
   
 - Analyze category-wise product counts.
 
+
    ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/abe17bfe0edf1121a96e7fc5bdcd53a743ef2aba/5.png)
+
   
 - Filter products priced above ₹2,000.
 
+
    ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/1550c3c846b1f0fdd5ea8f1d1204a0f6055c148c/6.png)
+
   
 - Visualize brand-wise revenue using a bar chart.
 
-   ![image alt]
+
+   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/ccae0d3735f4862d6bed60b5744bed48788d8f82/7.png)
+
+
 
 ##   Technologies Used
 
