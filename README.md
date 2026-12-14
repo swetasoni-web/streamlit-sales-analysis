@@ -119,7 +119,7 @@ Through this project, I gained practical experience in:
 
 MCA Student |  Data Analyst
 
-GitHub: https://github.com/sw etasoni-web
+GitHub: https://github.com/swetasoni-web
 
 ---
 
