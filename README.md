@@ -1,2 +1,126 @@
 # streamlit-sales-analysis
 An interactive clothing brand sales analysis dashboard built using Python, Pandas, Streamlit, and Matplotlib to analyze revenue, brand performance, product categories, pricing, and customer ratings.
+# 👕 Clothing Brand Sales Analysis Dashboard
+
+## Project Overview
+
+This project is an interactive **Clothing Brand Sales Analysis Dashboard** developed using Python and Streamlit.
+
+The dashboard analyzes clothing brand sales data and provides useful business insights through data analysis, filtering, calculations, and visualizations.
+
+The main objective is to understand sales performance, identify the highest revenue-generating brand, analyze product categories, and evaluate customer ratings.
+
+##  Project Objectives
+
+- Display the complete clothing brand sales dataset.
+- Calculate total sales revenue.
+- Identify the highest revenue-generating brand.
+- Calculate average product price and customer rating.
+- Analyze category-wise product counts.
+- Filter products priced above ₹2,000.
+- Visualize brand-wise revenue using a bar chart.
+
+##   Technologies Used
+
+- Python
+- Pandas
+- Streamlit
+- Matplotlib
+- Jupyter Notebook
+
+## Project Tasks
+
+| Task | Description |
+|---|---|
+| Task 1 | Display complete dataset and first 5 rows |
+| Task 2 | Calculate total sales revenue |
+| Task 3 | Find highest revenue-generating brand |
+| Task 4 | Calculate average price and rating |
+| Task 5 | Category-wise product count |
+| Task 6 | Filter products above ₹2,000 |
+| Task 7 | Brand-wise revenue visualization |
+
+## 📂 Project Structure
+
+```text
+streamlit-sales-analysis/
+│
+├── app.py
+├── clothing_brand_sales.csv
+├── requirements.txt
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/streamlit-sales-analysis.git
+```
+
+**Step 2: Navigate to the project folder**
+
+```bash
+cd streamlit-sales-analysis
+```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Step 4: Run the Streamlit application**
+
+```bash
+python -m streamlit run app.py
+```
+
+**Step 5: Upload the dataset**
+
+Open the local Streamlit URL in your browser and upload `clothing_brand_sales.csv` using the sidebar.
+
+##  Key Business Insights
+
+The analysis provides:
+
+- Total Sales Revenue: ₹2,60,400
+- Highest Revenue Brand: H&M
+- Highest Brand Revenue: ₹55,000
+- Average Product Price: ₹2,187.50
+- Average Customer Rating: 4.45/5
+
+## Python Concepts Applied
+
+- Data loading using Pandas
+- DataFrame operations
+- Creating calculated columns
+- GroupBy and aggregation
+- Mean and Sum functions
+- Value Counts
+- Conditional filtering
+- Data visualization using Matplotlib
+- Interactive dashboard development using Streamlit
+
+##  Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Data analysis using Python.
+- Data manipulation using Pandas.
+- Creating interactive dashboards with Streamlit.
+- Performing business-oriented sales analysis.
+- Visualizing data using Matplotlib.
+
+##  Author
+
+**Sweta Soni**
+
+MCA Student |  Data Analyst
+
+GitHub: https://github.com/sw etasoni-web
+
+---
+
+ If you find this project useful, feel free to explore the repository!
