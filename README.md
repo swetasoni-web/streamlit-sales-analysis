@@ -40,7 +40,7 @@ The main objective is to understand sales performance, identify the highest reve
   
 - Filter products priced above ₹2,000.
 
-   ![image alt]
+   ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/1550c3c846b1f0fdd5ea8f1d1204a0f6055c148c/6.png)
   
 - Visualize brand-wise revenue using a bar chart.
 
