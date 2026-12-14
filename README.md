@@ -10,6 +10,9 @@ The dashboard analyzes clothing brand sales data and provides useful business in
 
 The main objective is to understand sales performance, identify the highest revenue-generating brand, analyze product categories, and evaluate customer ratings.
 
+![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/dcd9e78833f5490e159f465d3555ffab83713698/1.png)
+
+
 ##  Project Objectives
 
 - Display the complete clothing brand sales dataset.
