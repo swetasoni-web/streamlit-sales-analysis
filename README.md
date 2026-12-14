@@ -17,12 +17,21 @@ The main objective is to understand sales performance, identify the highest reve
 
 - Display the complete clothing brand sales dataset.
 
-- ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/50a8d36b93989bf4d017ddb37e475f65d6a41792/2.png)
+  ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/50a8d36b93989bf4d017ddb37e475f65d6a41792/2.png)
 
 
 - Calculate total sales revenue.
+
+  ![image alt](https://github.com/swetasoni-web/streamlit-sales-analysis/blob/47d39d407be41df41ec7060429317cce0ca85ea9/3.png)
+
+  
 - Identify the highest revenue-generating brand.
+
+  ![image alt](
+  
 - Calculate average product price and customer rating.
+
+  ![image alt]
 - Analyze category-wise product counts.
 - Filter products priced above ₹2,000.
 - Visualize brand-wise revenue using a bar chart.
